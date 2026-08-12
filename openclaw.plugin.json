@@ -1,0 +1,19 @@
+{
+  "id": "fleet-controller",
+  "name": "Fleet Controller",
+  "description": "Add Fleet Controller tools to OpenClaw.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {},
+    "additionalProperties": false
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "echo"
+    ]
+  }
+}
